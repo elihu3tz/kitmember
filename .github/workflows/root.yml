@@ -1,0 +1,97 @@
+name: root
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: root-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  # ── 7: root = owner = author ──
+  root:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: read root.yml
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 - <<'PY'
+          import yaml
+          d = yaml.safe_load(open("root.yml", encoding="utf-8"))
+          print("author:", d["author"], "| owner:", d["owner"], "| root.author:", d["root"]["author"])
+          assert d["author"] == d["owner"] == d["root"]["author"] == d["root"]["owner"], "root != owner != author"
+          open("identity.txt", "w").write(d["author"])
+          PY
+      - name: every commit authored by root.yml identity
+        run: |
+          id=$(cat identity.txt)
+          bad=$(git log --format='%h %an | %cn' | awk -v id="$id" -F' [|] ' '{split($1,a," "); an=substr($1,length(a[1])+2); if (an!=id || ($2!=id && $2!="GitHub")) print}')
+          git log --format='%h %an | %cn'
+          if [ -n "$bad" ]; then echo "::error::commits not by $id:"; echo "$bad"; exit 1; fi
+          echo "all $(git rev-list --count HEAD) commits: author=$id, committer=$id or GitHub (web)"
+
+  # ── pack: blobs only, verified without git, then by git ──
+  pack:
+    needs: root
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: verify.py
+        run: python3 -I verify.py pack-*.pack manifest-blobs.json
+      - name: git index-pack == .idx
+        run: |
+          git index-pack -o "$RUNNER_TEMP/check.idx" pack-*.pack
+          cmp "$RUNNER_TEMP/check.idx" pack-*.idx && echo "idx identical"
+
+  # ── C++20 / C ──
+  cxx:
+    needs: root
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: functional (C++20)
+        working-directory: members/functional
+        run: |
+          g++ -std=c++20 -Wall -Wextra main.cc -o "$RUNNER_TEMP/fmain"
+          "$RUNNER_TEMP/fmain" && echo "main.cc: all AssertLaws pass"
+      - name: calculus (C++20)
+        working-directory: members/calculus
+        run: |
+          g++ -std=c++20 -Wall -Wextra -c calculus.cc -o "$RUNNER_TEMP/calculus.o"
+          g++ -std=c++20 -Wall -Wextra calculus_extras.cpp -o "$RUNNER_TEMP/extras"
+          "$RUNNER_TEMP/extras"
+      - name: marshal-c (C11 + laws)
+        working-directory: members/marshal-c
+        run: |
+          gcc -std=c11 -Wall -Wextra -pedantic -O2 marshal_kit.c -lm -o "$RUNNER_TEMP/marshal_kit"
+          "$RUNNER_TEMP/marshal_kit" ../calculus/calculus.cc ../calculus/calculus_extras.cpp \
+            --out "$RUNNER_TEMP/mk_out" --width 80
+
+  # ── C# kit + FunctionalAssertKit ──
+  cs:
+    needs: root
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: build + laws
+        working-directory: members/kit-cs
+        env:
+          DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+          DOTNET_NOLOGO: "1"
+        run: |
+          dotnet build -c Release
+          dotnet bin/Release/net8.0/kit.dll ../calculus/calculus.cc ../calculus/calculus_extras.cpp \
+            --out "$RUNNER_TEMP/cs_out" --width 80 --laws
