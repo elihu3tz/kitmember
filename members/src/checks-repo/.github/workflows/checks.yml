@@ -1,0 +1,48 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  OWNER_EMAIL: elihu3tz@gmail.com
+  MAX_ROUNDS: "12"
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history: root commit, fsck, verify-pack, bundle
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: julia-actions/setup-julia@v2
+      - uses: r-lib/actions/setup-r@v2
+
+      # Runs all 8 checks (max 3 in parallel) and the reverse feedback loop.
+      # Individual checks may fail mid-way; only the final result fails the job.
+      - name: Run checks
+        run: node tools/run-checks.mts
+
+      - name: Upload stacks and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checks-log
+          path: |
+            .checks/stack.git/
+            .checks/errors/
+          include-hidden-files: true

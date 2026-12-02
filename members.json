@@ -283,11 +283,58 @@
           "bytes": 458
         }
       ]
+    },
+    "src": {
+      "branch": "refs/heads/member/src",
+      "tree": "96b0e0fdc8defdc344c5c5d03e81fbc4f6e51e44",
+      "commit": "b9c6d1162981e98ef14d146c39495e7fcf741501",
+      "files": [
+        {
+          "path": "outputs/checks-repo.tar",
+          "blob": "7a425356fc499e4dcf9884901282364a8a643952",
+          "bytes": 30720
+        },
+        {
+          "path": "outputs/checks-repo.tar.sha256",
+          "blob": "669fbfa7de940ce9d92315b26019abe802d0e47c",
+          "bytes": 82
+        },
+        {
+          "path": "outputs/checks-repo/.gitattributes",
+          "blob": "7c4a13805892a0cd6c2f7b0254e2062e7a071a8e",
+          "bytes": 42
+        },
+        {
+          "path": "outputs/checks-repo/.github/workflows/checks.yml",
+          "blob": "23ef8b5089a65311e5f5881d391fb285f53e9c0e",
+          "bytes": 1146
+        },
+        {
+          "path": "outputs/checks-repo/.gitignore",
+          "blob": "3c57535368ffdee67408b79967794883e99989bc",
+          "bytes": 13
+        },
+        {
+          "path": "outputs/checks-repo/src/list",
+          "blob": "6f99e4ef7b268edaf5c5feeb2c568a240a40b035",
+          "bytes": 340
+        },
+        {
+          "path": "outputs/checks-repo/src/log",
+          "blob": "acebd92265ef853b6f716d2d13869ed5ab47a35d",
+          "bytes": 266
+        },
+        {
+          "path": "outputs/checks-repo/tools/run-checks.mts",
+          "blob": "a0870d9af030a94dcdda6d3b593415bc01d2b8c7",
+          "bytes": 10657
+        }
+      ]
     }
   },
   "laws": {
-    "total": 39,
-    "passed": 39
+    "total": 51,
+    "passed": 51
   },
   "joins": [
     {
@@ -296,6 +343,13 @@
         "0ac2bd31bd52a136852ea588f6873f5b03daf73a"
       ],
       "member": "outputs"
+    },
+    {
+      "parents": [
+        "1e3d135e0cb66a84a13769dadbe94200d834b7be",
+        "b9c6d1162981e98ef14d146c39495e7fcf741501"
+      ],
+      "member": "src"
     }
   ]
 }

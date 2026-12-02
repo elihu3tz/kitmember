@@ -100,3 +100,27 @@
 {"law": "Join(First(c), Last(c)) == c", "ok": "true", "detail": "46a948d8d0780d3bbd215b696e7747832469235d"}
 {"law": "Invert(High)==Low: outputs", "ok": "true", "detail": "b323ef689eaac7a9bebafcb8cdbdb9a5a2967348"}
 {"law": "Invert(Invert(outputs)) == outputs (tree)", "ok": "true", "detail": "1eba4197c73f65d9d753c2a566e7da0a5a9e8a20"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo.tar", "blob": "7a425356fc499e4dcf9884901282364a8a643952", "bytes": "30720"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo.tar.sha256", "blob": "669fbfa7de940ce9d92315b26019abe802d0e47c", "bytes": "82"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo/.gitattributes", "blob": "7c4a13805892a0cd6c2f7b0254e2062e7a071a8e", "bytes": "42"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo/.github/workflows/checks.yml", "blob": "23ef8b5089a65311e5f5881d391fb285f53e9c0e", "bytes": "1146"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo/.gitignore", "blob": "3c57535368ffdee67408b79967794883e99989bc", "bytes": "13"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo/src/list", "blob": "6f99e4ef7b268edaf5c5feeb2c568a240a40b035", "bytes": "340"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo/src/log", "blob": "acebd92265ef853b6f716d2d13869ed5ab47a35d", "bytes": "266"}
+{"op": "hash-object", "member": "src", "path": "outputs/checks-repo/tools/run-checks.mts", "blob": "a0870d9af030a94dcdda6d3b593415bc01d2b8c7", "bytes": "10657"}
+{"op": "write-tree", "member": "src", "tree": "96b0e0fdc8defdc344c5c5d03e81fbc4f6e51e44"}
+{"op": "commit-tree", "member": "src", "tree": "96b0e0fdc8defdc344c5c5d03e81fbc4f6e51e44", "commit": "b9c6d1162981e98ef14d146c39495e7fcf741501", "ref": "refs/heads/member/src"}
+{"op": "mktree", "path": "members", "tree": "19458244f1cb3254c1605f4fcc71899e6fed0362"}
+{"op": "mktree", "path": "plumbing", "tree": "cd4abc1e989dac3d26e68d27861e4e257625dcc8"}
+{"law": "First(Join(main,src))/members/src == First(member/src)", "ok": "true", "detail": "96b0e0fdc8defdc344c5c5d03e81fbc4f6e51e44"}
+{"law": "First(Join(main,src))/members/artifacts == First(main)/members/artifacts", "ok": "true", "detail": "artifacts"}
+{"law": "First(Join(main,src))/members/calculus == First(main)/members/calculus", "ok": "true", "detail": "calculus"}
+{"law": "First(Join(main,src))/members/functional == First(main)/members/functional", "ok": "true", "detail": "functional"}
+{"law": "First(Join(main,src))/members/kit-cs == First(main)/members/kit-cs", "ok": "true", "detail": "kit-cs"}
+{"law": "First(Join(main,src))/members/marshal-c == First(main)/members/marshal-c", "ok": "true", "detail": "marshal-c"}
+{"law": "First(Join(main,src))/members/originals == First(main)/members/originals", "ok": "true", "detail": "originals"}
+{"law": "First(Join(main,src))/members/outputs == First(main)/members/outputs", "ok": "true", "detail": "outputs"}
+{"law": "Last(Join(main,src)) == (main, member/src)", "ok": "true", "detail": "1e3d135e0cb66a84a13769dadbe94200d834b7be b9c6d1162981e98ef14d146c39495e7fcf741501"}
+{"law": "Join(First(c), Last(c)) == c", "ok": "true", "detail": "074c0cb1007c4065dd0ffb8d6a164a0d8c081b06"}
+{"law": "Invert(High)==Low: src", "ok": "true", "detail": "37914626b46d6107af987469e41028e526948a65"}
+{"law": "Invert(Invert(src)) == src (tree)", "ok": "true", "detail": "5c7d0fcecf8d8b98a6b076cb9b0c90bd4fedbc1e"}
