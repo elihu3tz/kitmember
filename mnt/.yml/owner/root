@@ -1,0 +1,20 @@
+ROOT:
+  storage: bare
+  objects: shared-pack
+
+  inherit:
+    kitmember:
+      source: Uni.cc
+      ref: main
+
+
+  integrity:
+    preserve_commits: true
+    preserve_trees: true
+    preserve_blobs: true
+    preserve_refs: true
+    self_contained_pack: true
+    merge: false
+    rewrite: false
+
+  UNION: not(merge)=rebase==true
