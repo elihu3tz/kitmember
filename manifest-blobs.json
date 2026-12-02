@@ -1,0 +1,405 @@
+{
+  "repo": "kit.git",
+  "layout": "blobs only, refs/blobs/<path>, no tree",
+  "files": [
+    {
+      "path": "MANIFEST.sha256",
+      "ref": "refs/blobs/MANIFEST.sha256",
+      "blob": "3be8457e8d79f6e491ba05616073a762a04f35a7",
+      "bytes": 1998,
+      "sha256": "fd713be7d8ec1aea0c296203042e89d08fdfb4cac40f2f540b73a7a3485a1036"
+    },
+    {
+      "path": "all_code.yaml",
+      "ref": "refs/blobs/all_code.yaml",
+      "blob": "2a8b558669d610135d01c16dcd100c715c6b2a3a",
+      "bytes": 153271,
+      "sha256": "72dd66880838db3c6a27850970a6cb4b2d05e6b34d47e7833c1dd90056738ffb"
+    },
+    {
+      "path": "bundle.tar.gz",
+      "ref": "refs/blobs/bundle.tar.gz",
+      "blob": "473e19fd9f913245629e2307439aa602e24f1c35",
+      "bytes": 61744,
+      "sha256": "8182a7bb93f64e4fb5c9a938c68e8889c762f0c810fc2bbefb3058838ba3881b"
+    },
+    {
+      "path": "calculus.cc",
+      "ref": "refs/blobs/calculus.cc",
+      "blob": "7f808d2e270d9fec6f3bdf8bf97bcf0026cab88b",
+      "bytes": 6598,
+      "sha256": "5385847e18787b7d99c13ce9fb798bc431e801757eb756fa4ad2b3b668660c91"
+    },
+    {
+      "path": "calculus_extras.cpp",
+      "ref": "refs/blobs/calculus_extras.cpp",
+      "blob": "8e912033537ccc5bc3028e8f84b53dc1ca4e3631",
+      "bytes": 7952,
+      "sha256": "562d095d265b807416b0e4eaa172769a362a4b0b61060d31c76638626d432f19"
+    },
+    {
+      "path": "functional/Differential.hpp",
+      "ref": "refs/blobs/functional/Differential.hpp",
+      "blob": "2c3bf269870c9768028cb4c41869c24dfe36548f",
+      "bytes": 1330,
+      "sha256": "6608ae88a7954b818b80ed200bce28ee505008e90d387d28368a41d164776ad7"
+    },
+    {
+      "path": "functional/FunctionalAssertKit.hpp",
+      "ref": "refs/blobs/functional/FunctionalAssertKit.hpp",
+      "blob": "20ad10d430d615b724e4e197357223a07e5dea63",
+      "bytes": 1445,
+      "sha256": "7cce9da9a7739299ad60f5b38bcc3a1fd3d3206e6312e65f01c3bb0e4433b335"
+    },
+    {
+      "path": "functional/add_member.sh",
+      "ref": "refs/blobs/functional/add_member.sh",
+      "blob": "777c41152b855f3c7d7768d28ac0390af8705cf3",
+      "bytes": 7341,
+      "sha256": "8fcdff13accd0453b5fc154c455987d0945d7d8e5ced8d476fd1aa27191ae0e5"
+    },
+    {
+      "path": "functional/build.sh",
+      "ref": "refs/blobs/functional/build.sh",
+      "blob": "57306fc09956b2a418819b219bb252a6255e8139",
+      "bytes": 9388,
+      "sha256": "81b6d64e1bbdc4bcc211c15d7f6fc54079f7a020236d629669b7c3cd7b63be5c"
+    },
+    {
+      "path": "functional/main.cc",
+      "ref": "refs/blobs/functional/main.cc",
+      "blob": "bb2ebec9c16221b47925f0a5d05fa4ff089723b4",
+      "bytes": 658,
+      "sha256": "905d54b13fedac05d5c2378f6cdfdc804ca2330ac8d04d64ae3c2da3df552622"
+    },
+    {
+      "path": "kit/FunctionalAssertKit.cs",
+      "ref": "refs/blobs/kit/FunctionalAssertKit.cs",
+      "blob": "6a72c731094ef2307c363c9abc5645eef6fb48fc",
+      "bytes": 2723,
+      "sha256": "5cb0c50d0239d7a9478858b1222056343c12e2050366829c59030a9636a3cb82"
+    },
+    {
+      "path": "kit/Kit.csproj",
+      "ref": "refs/blobs/kit/Kit.csproj",
+      "blob": "cc10bbe3a50279a5bf80218d345eff606d99b778",
+      "bytes": 313,
+      "sha256": "bf11e2794983523a5467a54d3b4d4a36e951719acc53bd065d5fc13e3d783de5"
+    },
+    {
+      "path": "kit/KitImport.cs",
+      "ref": "refs/blobs/kit/KitImport.cs",
+      "blob": "7442d6b33de35ec35c983a2769f6b67c76bf0a12",
+      "bytes": 4685,
+      "sha256": "77f37c8c430fea4546aeb9cf4e95b1d38256b7eec3cbc05c07b474f2d0c7dbe0"
+    },
+    {
+      "path": "kit/KitLaws.cs",
+      "ref": "refs/blobs/kit/KitLaws.cs",
+      "blob": "1cd9d63c254a66a9d09db71a75e92e29ba307156",
+      "bytes": 4085,
+      "sha256": "a3bfcac88ac6e2ca59936aeba3384f183394e7fea9c3bc32a1fc18f8a78ca4ad"
+    },
+    {
+      "path": "kit/Not.cs",
+      "ref": "refs/blobs/kit/Not.cs",
+      "blob": "eee613b5a3f28654a9eb8280f2eb92b9ac98ad3c",
+      "bytes": 1313,
+      "sha256": "d0ba9773bead8823b1aa115d25c0d2d1f730a5366099cece47678baf6c966c30"
+    },
+    {
+      "path": "kit/Similarity.cs",
+      "ref": "refs/blobs/kit/Similarity.cs",
+      "blob": "9f6698211a42297682568b08992ebb5e437b522e",
+      "bytes": 1982,
+      "sha256": "b7a2ed4b696e9b8302addefdf9f8d697a279c79235f5b71c34c568dfe760c01c"
+    },
+    {
+      "path": "kit/SoftWrap.cs",
+      "ref": "refs/blobs/kit/SoftWrap.cs",
+      "blob": "013c480d83f70bc2b26ec3e96e12002431778226",
+      "bytes": 2743,
+      "sha256": "78845a569ffe920fc18a6e73f77b6f57cf2408ea7ce525ac87e33edecfcdd2b3"
+    },
+    {
+      "path": "kit/Source.cs",
+      "ref": "refs/blobs/kit/Source.cs",
+      "blob": "e6889adfb88501966fc3e9df4eb04bb4c6ef4561",
+      "bytes": 5063,
+      "sha256": "fdd347af2835ef769d62647a3f5ce500cd0a3470323df9a55c7f2c6f8ee65792"
+    },
+    {
+      "path": "kit/out/not_cc.cpp",
+      "ref": "refs/blobs/kit/out/not_cc.cpp",
+      "blob": "e39ccae473be933f2e766c8722ac7172bfb77108",
+      "bytes": 7988,
+      "sha256": "311d82d6eb097bd906911a5d691bf30725ceb8425cb8a945a76099e1a4a54be6"
+    },
+    {
+      "path": "kit/out/not_cpp.cc",
+      "ref": "refs/blobs/kit/out/not_cpp.cc",
+      "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b",
+      "bytes": 6656,
+      "sha256": "74d6a711ec107837283bb4f8098294903b6f57a8cb3c3ce8d5ff7ed19e100cb9"
+    },
+    {
+      "path": "kit/out_expanded/not_cc.cpp",
+      "ref": "refs/blobs/kit/out_expanded/not_cc.cpp",
+      "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33",
+      "bytes": 7678,
+      "sha256": "fde0b48d23180e4edbce8252ffe55051498a2b84878003a9bc6af786ceb2b3a9"
+    },
+    {
+      "path": "kit/out_expanded/not_cpp.cc",
+      "ref": "refs/blobs/kit/out_expanded/not_cpp.cc",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "marshal/differential_marshal.h",
+      "ref": "refs/blobs/marshal/differential_marshal.h",
+      "blob": "c6672c6fc46fcb633df9e6b130d7f6650587a617",
+      "bytes": 19793,
+      "sha256": "773de1db97af76c7c4a9b96b46f18b82430a065a39001fdafa9efefeeb32adbc"
+    },
+    {
+      "path": "marshal/marshal_kit.c",
+      "ref": "refs/blobs/marshal/marshal_kit.c",
+      "blob": "ac055aaf4d0d2ddb44945b7cb26c678ea979c6bc",
+      "bytes": 24488,
+      "sha256": "3e89c3ac20438d3b4566b1c24be231c09b7c33919492aae10512d0edd8533bb1"
+    },
+    {
+      "path": "marshal/marshal_laws.h",
+      "ref": "refs/blobs/marshal/marshal_laws.h",
+      "blob": "e86d7cf92bdb0ef3a0e90bf91e4761725546a09d",
+      "bytes": 13768,
+      "sha256": "64943a3ec942c3478793ba3f7227879c5c59aceb291283a68b6d54cdbbeb72d5"
+    },
+    {
+      "path": "marshal/out/not_cc.cpp",
+      "ref": "refs/blobs/marshal/out/not_cc.cpp",
+      "blob": "e39ccae473be933f2e766c8722ac7172bfb77108",
+      "bytes": 7988,
+      "sha256": "311d82d6eb097bd906911a5d691bf30725ceb8425cb8a945a76099e1a4a54be6"
+    },
+    {
+      "path": "marshal/out/not_cpp.cc",
+      "ref": "refs/blobs/marshal/out/not_cpp.cc",
+      "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b",
+      "bytes": 6656,
+      "sha256": "74d6a711ec107837283bb4f8098294903b6f57a8cb3c3ce8d5ff7ed19e100cb9"
+    },
+    {
+      "path": "marshal/out_expanded/not_cc.cpp",
+      "ref": "refs/blobs/marshal/out_expanded/not_cc.cpp",
+      "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33",
+      "bytes": 7678,
+      "sha256": "fde0b48d23180e4edbce8252ffe55051498a2b84878003a9bc6af786ceb2b3a9"
+    },
+    {
+      "path": "marshal/out_expanded/not_cpp.cc",
+      "ref": "refs/blobs/marshal/out_expanded/not_cpp.cc",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "message.mts",
+      "ref": "refs/blobs/message.mts",
+      "blob": "9ae37bd47ecf13e0a2a2ec9eecf0f4f13cb38956",
+      "bytes": 6345,
+      "sha256": "5ac2174773c87f772661a93a0467a6dca9fa6f55bbc30c8784194f1ef4821771"
+    },
+    {
+      "path": "message.ts",
+      "ref": "refs/blobs/message.ts",
+      "blob": "e3f77f719152386a21bc458a930b6414ada599dd",
+      "bytes": 6670,
+      "sha256": "c50154090b431fe1eb7390839f25c48459699933fab93da0599750fef7e51e32"
+    },
+    {
+      "path": "originals/Uni.cc.txt",
+      "ref": "refs/blobs/originals/Uni.cc.txt",
+      "blob": "fd5dc4ad1186f9569862dd6747fbedf19a2c91da",
+      "bytes": 4957,
+      "sha256": "a4ba979b097f09a78a5923dc81fa3ebebdad4a21ba6328241e88e63fe27afcc0"
+    },
+    {
+      "path": "outputs/MANIFEST.sha256",
+      "ref": "refs/blobs/outputs/MANIFEST.sha256",
+      "blob": "3be8457e8d79f6e491ba05616073a762a04f35a7",
+      "bytes": 1998,
+      "sha256": "fd713be7d8ec1aea0c296203042e89d08fdfb4cac40f2f540b73a7a3485a1036"
+    },
+    {
+      "path": "outputs/bundle.tar.gz",
+      "ref": "refs/blobs/outputs/bundle.tar.gz",
+      "blob": "473e19fd9f913245629e2307439aa602e24f1c35",
+      "bytes": 61744,
+      "sha256": "8182a7bb93f64e4fb5c9a938c68e8889c762f0c810fc2bbefb3058838ba3881b"
+    },
+    {
+      "path": "outputs/kit/out/not_cc.cpp",
+      "ref": "refs/blobs/outputs/kit/out/not_cc.cpp",
+      "blob": "e39ccae473be933f2e766c8722ac7172bfb77108",
+      "bytes": 7988,
+      "sha256": "311d82d6eb097bd906911a5d691bf30725ceb8425cb8a945a76099e1a4a54be6"
+    },
+    {
+      "path": "outputs/kit/out/not_cpp.cc",
+      "ref": "refs/blobs/outputs/kit/out/not_cpp.cc",
+      "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b",
+      "bytes": 6656,
+      "sha256": "74d6a711ec107837283bb4f8098294903b6f57a8cb3c3ce8d5ff7ed19e100cb9"
+    },
+    {
+      "path": "outputs/kit/out_expanded/not_cc.cpp",
+      "ref": "refs/blobs/outputs/kit/out_expanded/not_cc.cpp",
+      "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33",
+      "bytes": 7678,
+      "sha256": "fde0b48d23180e4edbce8252ffe55051498a2b84878003a9bc6af786ceb2b3a9"
+    },
+    {
+      "path": "outputs/kit/out_expanded/not_cpp.cc",
+      "ref": "refs/blobs/outputs/kit/out_expanded/not_cpp.cc",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "outputs/marshal/out/not_cc.cpp",
+      "ref": "refs/blobs/outputs/marshal/out/not_cc.cpp",
+      "blob": "e39ccae473be933f2e766c8722ac7172bfb77108",
+      "bytes": 7988,
+      "sha256": "311d82d6eb097bd906911a5d691bf30725ceb8425cb8a945a76099e1a4a54be6"
+    },
+    {
+      "path": "outputs/marshal/out/not_cpp.cc",
+      "ref": "refs/blobs/outputs/marshal/out/not_cpp.cc",
+      "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b",
+      "bytes": 6656,
+      "sha256": "74d6a711ec107837283bb4f8098294903b6f57a8cb3c3ce8d5ff7ed19e100cb9"
+    },
+    {
+      "path": "outputs/marshal/out_expanded/not_cc.cpp",
+      "ref": "refs/blobs/outputs/marshal/out_expanded/not_cc.cpp",
+      "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33",
+      "bytes": 7678,
+      "sha256": "fde0b48d23180e4edbce8252ffe55051498a2b84878003a9bc6af786ceb2b3a9"
+    },
+    {
+      "path": "outputs/marshal/out_expanded/not_cpp.cc",
+      "ref": "refs/blobs/outputs/marshal/out_expanded/not_cpp.cc",
+      "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "outputs/scratchpad/calc.cpp",
+      "ref": "refs/blobs/outputs/scratchpad/calc.cpp",
+      "blob": "2cd8e3cccf3bb84d1ec712e8328d969e5c02cb15",
+      "bytes": 1132,
+      "sha256": "1d0765308b40a50835d629751a34c0da36dd34b0f6528dcf4bc33d669f9da1ef"
+    },
+    {
+      "path": "outputs/scratchpad/calculus.hpp",
+      "ref": "refs/blobs/outputs/scratchpad/calculus.hpp",
+      "blob": "a592ee04b96f7d06d3e2f7ed24cd03da4ea4fc70",
+      "bytes": 4226,
+      "sha256": "a006aae74821ec16d754433eaecc024d257362a99c85ffb64abbf2654c5271c2"
+    },
+    {
+      "path": "outputs/scratchpad/check.cpp",
+      "ref": "refs/blobs/outputs/scratchpad/check.cpp",
+      "blob": "005e5dfdfedd9217109bd0b33a72c18623232aac",
+      "bytes": 901,
+      "sha256": "9495bcc3d9301dac3d7097f9ec1076fa315993119074334c55c19aeb12d3230f"
+    },
+    {
+      "path": "outputs/scratchpad/check2.cpp",
+      "ref": "refs/blobs/outputs/scratchpad/check2.cpp",
+      "blob": "efcc7a0837acd04223fe87562c8642288d2a8a79",
+      "bytes": 1560,
+      "sha256": "93a4c4a6ccac9f8b56129b4bf04ec9c15261cb0031ee1445a280cd272af2a376"
+    },
+    {
+      "path": "outputs/scratchpad/ct.cc",
+      "ref": "refs/blobs/outputs/scratchpad/ct.cc",
+      "blob": "7a15efb0104bf901fcf04e7d4b86f611fc648436",
+      "bytes": 243,
+      "sha256": "463c871a39499ceb7f50ca86cb7cfb2ad32a9b6076ba81629445ae33dbeb6ed1"
+    },
+    {
+      "path": "outputs/scratchpad/dm.h",
+      "ref": "refs/blobs/outputs/scratchpad/dm.h",
+      "blob": "c2750b97f082ecd2f1791d3123beb172ce4428fb",
+      "bytes": 11111,
+      "sha256": "4587b1d273b20787bcc2f0a197fcd7d6e3e769d6644433275c1a9bc13211d1c3"
+    },
+    {
+      "path": "outputs/scratchpad/layout.hpp",
+      "ref": "refs/blobs/outputs/scratchpad/layout.hpp",
+      "blob": "6f38270f5673861544f1ef171944db89d8bd11f4",
+      "bytes": 1330,
+      "sha256": "c8c91ee533a40a14605610f396f43e473477ac59193d79bceb9c00bb3087c6eb"
+    },
+    {
+      "path": "outputs/scratchpad/system.cpp",
+      "ref": "refs/blobs/outputs/scratchpad/system.cpp",
+      "blob": "116d3ff1ee9d5133e8f993ab0f303638b88339ac",
+      "bytes": 1853,
+      "sha256": "b828735df37ab8f367debaa256a6d287051950caea7afb2debbda2caf671c78b"
+    },
+    {
+      "path": "outputs/scratchpad/t.c",
+      "ref": "refs/blobs/outputs/scratchpad/t.c",
+      "blob": "7ec64d526f8a6ba195c6b3e316e0917d8eafc18a",
+      "bytes": 772,
+      "sha256": "85e7ab3810801946cbf3b0eecea2f5b18044bc12a42430d8267efed094034e46"
+    },
+    {
+      "path": "outputs/scratchpad/t2.c",
+      "ref": "refs/blobs/outputs/scratchpad/t2.c",
+      "blob": "46ac5e590e3db10f7e635027173109eef02ffead",
+      "bytes": 429,
+      "sha256": "a117855b3c29bcf78b659a4b4525d3ddc513ffbef5dc3caa5f5a4d0abca8427e"
+    },
+    {
+      "path": "outputs/scratchpad/t3.cc",
+      "ref": "refs/blobs/outputs/scratchpad/t3.cc",
+      "blob": "c08a31297e8b0e2d98a4360b3e6f1f603ab71f11",
+      "bytes": 421,
+      "sha256": "1b8809716deebdfdfcabfc40b8c2811883e29a4afeebad3936be71cab0ceda71"
+    },
+    {
+      "path": "outputs/scratchpad/tdm.c",
+      "ref": "refs/blobs/outputs/scratchpad/tdm.c",
+      "blob": "bc441b69ea3c533d8b08243589910df45d255c48",
+      "bytes": 1948,
+      "sha256": "27ec6e3f5de6976e08b8ede228959f81890665fb1f2d966edb9ac403e576af31"
+    },
+    {
+      "path": "outputs/scratchpad/tl.c",
+      "ref": "refs/blobs/outputs/scratchpad/tl.c",
+      "blob": "d16ccf2ccc0ca34a6b4c7e330bb81034aa38bd7d",
+      "bytes": 284,
+      "sha256": "fbd0f0dfd879fba57b4337887cf4c6c12a5f8d01cba4055292c3525e7fc9b8e3"
+    },
+    {
+      "path": "outputs/scratchpad/uni.h",
+      "ref": "refs/blobs/outputs/scratchpad/uni.h",
+      "blob": "b30392e608e922d346c6e87fec9efb9792262e6e",
+      "bytes": 3886,
+      "sha256": "b0762fb75e801e19109f1c0605ae2cbf0c43b7b838d8ddf80e9a7119574dd0c3"
+    },
+    {
+      "path": "outputs/scratchpad/v1.cc",
+      "ref": "refs/blobs/outputs/scratchpad/v1.cc",
+      "blob": "0363a171a815eac25b4b78d5ec11139f85b50adb",
+      "bytes": 458,
+      "sha256": "26ee68d60fdc0bad5eeaa0dca1e0b71527ff2b1480d6dbf39ab3ec8aa72c21fa"
+    }
+  ]
+}
