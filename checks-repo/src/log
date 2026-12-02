@@ -1,0 +1,7 @@
+verified: 2026-12-02T14:20:42Z
+source: /home/claude  target: /mnt/user-data/outputs/checks-repo
+list sha256: 09a1f69f6b6e11c84607abf27c3d1af7d7a46b1e87e4bf319501d8ecdfa88b00
+.github/workflows/checks.yml: OK
+tools/run-checks.mts: OK
+.gitattributes: OK
+.gitignore: OK
