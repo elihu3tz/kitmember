@@ -1,0 +1,12 @@
+author: &identity elihu3tz
+owner: *identity
+
+root: &root
+  author: *identity
+  owner: *identity
+  repo: tmp
+  ref: main
+  src: Uni.cc
+  remote: https://github.com/elihu3tz/tmp.git
+
+source: *root
