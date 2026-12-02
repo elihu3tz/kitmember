@@ -151,10 +151,151 @@
           "bytes": 153271
         }
       ]
+    },
+    "outputs": {
+      "branch": "refs/heads/member/outputs",
+      "tree": "8639ba2c9523de40d04a22eebc2f6fc2d7e5515f",
+      "commit": "0ac2bd31bd52a136852ea588f6873f5b03daf73a",
+      "files": [
+        {
+          "path": "outputs/MANIFEST.sha256",
+          "blob": "3be8457e8d79f6e491ba05616073a762a04f35a7",
+          "bytes": 1998
+        },
+        {
+          "path": "outputs/bundle.tar.gz",
+          "blob": "473e19fd9f913245629e2307439aa602e24f1c35",
+          "bytes": 61744
+        },
+        {
+          "path": "outputs/kit/out/not_cc.cpp",
+          "blob": "e39ccae473be933f2e766c8722ac7172bfb77108",
+          "bytes": 7988
+        },
+        {
+          "path": "outputs/kit/out/not_cpp.cc",
+          "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b",
+          "bytes": 6656
+        },
+        {
+          "path": "outputs/kit/out_expanded/not_cc.cpp",
+          "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33",
+          "bytes": 7678
+        },
+        {
+          "path": "outputs/kit/out_expanded/not_cpp.cc",
+          "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "bytes": 1
+        },
+        {
+          "path": "outputs/marshal/out/not_cc.cpp",
+          "blob": "e39ccae473be933f2e766c8722ac7172bfb77108",
+          "bytes": 7988
+        },
+        {
+          "path": "outputs/marshal/out/not_cpp.cc",
+          "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b",
+          "bytes": 6656
+        },
+        {
+          "path": "outputs/marshal/out_expanded/not_cc.cpp",
+          "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33",
+          "bytes": 7678
+        },
+        {
+          "path": "outputs/marshal/out_expanded/not_cpp.cc",
+          "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "bytes": 1
+        },
+        {
+          "path": "outputs/scratchpad/calc.cpp",
+          "blob": "2cd8e3cccf3bb84d1ec712e8328d969e5c02cb15",
+          "bytes": 1132
+        },
+        {
+          "path": "outputs/scratchpad/calculus.hpp",
+          "blob": "a592ee04b96f7d06d3e2f7ed24cd03da4ea4fc70",
+          "bytes": 4226
+        },
+        {
+          "path": "outputs/scratchpad/check.cpp",
+          "blob": "005e5dfdfedd9217109bd0b33a72c18623232aac",
+          "bytes": 901
+        },
+        {
+          "path": "outputs/scratchpad/check2.cpp",
+          "blob": "efcc7a0837acd04223fe87562c8642288d2a8a79",
+          "bytes": 1560
+        },
+        {
+          "path": "outputs/scratchpad/ct.cc",
+          "blob": "7a15efb0104bf901fcf04e7d4b86f611fc648436",
+          "bytes": 243
+        },
+        {
+          "path": "outputs/scratchpad/dm.h",
+          "blob": "c2750b97f082ecd2f1791d3123beb172ce4428fb",
+          "bytes": 11111
+        },
+        {
+          "path": "outputs/scratchpad/layout.hpp",
+          "blob": "6f38270f5673861544f1ef171944db89d8bd11f4",
+          "bytes": 1330
+        },
+        {
+          "path": "outputs/scratchpad/system.cpp",
+          "blob": "116d3ff1ee9d5133e8f993ab0f303638b88339ac",
+          "bytes": 1853
+        },
+        {
+          "path": "outputs/scratchpad/t.c",
+          "blob": "7ec64d526f8a6ba195c6b3e316e0917d8eafc18a",
+          "bytes": 772
+        },
+        {
+          "path": "outputs/scratchpad/t2.c",
+          "blob": "46ac5e590e3db10f7e635027173109eef02ffead",
+          "bytes": 429
+        },
+        {
+          "path": "outputs/scratchpad/t3.cc",
+          "blob": "c08a31297e8b0e2d98a4360b3e6f1f603ab71f11",
+          "bytes": 421
+        },
+        {
+          "path": "outputs/scratchpad/tdm.c",
+          "blob": "bc441b69ea3c533d8b08243589910df45d255c48",
+          "bytes": 1948
+        },
+        {
+          "path": "outputs/scratchpad/tl.c",
+          "blob": "d16ccf2ccc0ca34a6b4c7e330bb81034aa38bd7d",
+          "bytes": 284
+        },
+        {
+          "path": "outputs/scratchpad/uni.h",
+          "blob": "b30392e608e922d346c6e87fec9efb9792262e6e",
+          "bytes": 3886
+        },
+        {
+          "path": "outputs/scratchpad/v1.cc",
+          "blob": "0363a171a815eac25b4b78d5ec11139f85b50adb",
+          "bytes": 458
+        }
+      ]
     }
   },
   "laws": {
-    "total": 28,
-    "passed": 28
-  }
+    "total": 39,
+    "passed": 39
+  },
+  "joins": [
+    {
+      "parents": [
+        "ceb2693ed6b70d229cd78b55396f7117237f972b",
+        "0ac2bd31bd52a136852ea588f6873f5b03daf73a"
+      ],
+      "member": "outputs"
+    }
+  ]
 }

@@ -60,3 +60,43 @@
 {"law": "Invert(High)==Low: artifacts", "ok": "true", "detail": "1e25504e4e1aebaa5dd07248af3cbd29b856f3c9"}
 {"law": "Invert(Low)==High: artifacts", "ok": "true", "detail": "62744471ad765c7333abbae0c25f4844641fe3b6"}
 {"law": "Invert(Invert(artifacts)) == artifacts (tree)", "ok": "true", "detail": "62744471ad765c7333abbae0c25f4844641fe3b6"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/MANIFEST.sha256", "blob": "3be8457e8d79f6e491ba05616073a762a04f35a7", "bytes": "1998"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/bundle.tar.gz", "blob": "473e19fd9f913245629e2307439aa602e24f1c35", "bytes": "61744"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/kit/out/not_cc.cpp", "blob": "e39ccae473be933f2e766c8722ac7172bfb77108", "bytes": "7988"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/kit/out/not_cpp.cc", "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b", "bytes": "6656"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/kit/out_expanded/not_cc.cpp", "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33", "bytes": "7678"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/kit/out_expanded/not_cpp.cc", "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc", "bytes": "1"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/marshal/out/not_cc.cpp", "blob": "e39ccae473be933f2e766c8722ac7172bfb77108", "bytes": "7988"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/marshal/out/not_cpp.cc", "blob": "778e5c3c6362700ffdb0c81535b410eece87b04b", "bytes": "6656"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/marshal/out_expanded/not_cc.cpp", "blob": "f82ba7fcd739a2ec64186644f37c60ffad0a9c33", "bytes": "7678"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/marshal/out_expanded/not_cpp.cc", "blob": "8b137891791fe96927ad78e64b0aad7bded08bdc", "bytes": "1"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/calc.cpp", "blob": "2cd8e3cccf3bb84d1ec712e8328d969e5c02cb15", "bytes": "1132"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/calculus.hpp", "blob": "a592ee04b96f7d06d3e2f7ed24cd03da4ea4fc70", "bytes": "4226"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/check.cpp", "blob": "005e5dfdfedd9217109bd0b33a72c18623232aac", "bytes": "901"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/check2.cpp", "blob": "efcc7a0837acd04223fe87562c8642288d2a8a79", "bytes": "1560"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/ct.cc", "blob": "7a15efb0104bf901fcf04e7d4b86f611fc648436", "bytes": "243"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/dm.h", "blob": "c2750b97f082ecd2f1791d3123beb172ce4428fb", "bytes": "11111"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/layout.hpp", "blob": "6f38270f5673861544f1ef171944db89d8bd11f4", "bytes": "1330"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/system.cpp", "blob": "116d3ff1ee9d5133e8f993ab0f303638b88339ac", "bytes": "1853"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/t.c", "blob": "7ec64d526f8a6ba195c6b3e316e0917d8eafc18a", "bytes": "772"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/t2.c", "blob": "46ac5e590e3db10f7e635027173109eef02ffead", "bytes": "429"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/t3.cc", "blob": "c08a31297e8b0e2d98a4360b3e6f1f603ab71f11", "bytes": "421"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/tdm.c", "blob": "bc441b69ea3c533d8b08243589910df45d255c48", "bytes": "1948"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/tl.c", "blob": "d16ccf2ccc0ca34a6b4c7e330bb81034aa38bd7d", "bytes": "284"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/uni.h", "blob": "b30392e608e922d346c6e87fec9efb9792262e6e", "bytes": "3886"}
+{"op": "hash-object", "member": "outputs", "path": "outputs/scratchpad/v1.cc", "blob": "0363a171a815eac25b4b78d5ec11139f85b50adb", "bytes": "458"}
+{"op": "write-tree", "member": "outputs", "tree": "8639ba2c9523de40d04a22eebc2f6fc2d7e5515f"}
+{"op": "commit-tree", "member": "outputs", "tree": "8639ba2c9523de40d04a22eebc2f6fc2d7e5515f", "commit": "0ac2bd31bd52a136852ea588f6873f5b03daf73a", "ref": "refs/heads/member/outputs"}
+{"op": "mktree", "path": "members", "tree": "e50f1dbbe28857c9da4d9b80c0d1abb2e2633f52"}
+{"op": "mktree", "path": "plumbing", "tree": "cd4abc1e989dac3d26e68d27861e4e257625dcc8"}
+{"law": "First(Join(main,outputs))/members/outputs == First(member/outputs)", "ok": "true", "detail": "8639ba2c9523de40d04a22eebc2f6fc2d7e5515f"}
+{"law": "First(Join(main,outputs))/members/artifacts == First(main)/members/artifacts", "ok": "true", "detail": "artifacts"}
+{"law": "First(Join(main,outputs))/members/calculus == First(main)/members/calculus", "ok": "true", "detail": "calculus"}
+{"law": "First(Join(main,outputs))/members/functional == First(main)/members/functional", "ok": "true", "detail": "functional"}
+{"law": "First(Join(main,outputs))/members/kit-cs == First(main)/members/kit-cs", "ok": "true", "detail": "kit-cs"}
+{"law": "First(Join(main,outputs))/members/marshal-c == First(main)/members/marshal-c", "ok": "true", "detail": "marshal-c"}
+{"law": "First(Join(main,outputs))/members/originals == First(main)/members/originals", "ok": "true", "detail": "originals"}
+{"law": "Last(Join(main,outputs)) == (main, member/outputs)", "ok": "true", "detail": "ceb2693ed6b70d229cd78b55396f7117237f972b 0ac2bd31bd52a136852ea588f6873f5b03daf73a"}
+{"law": "Join(First(c), Last(c)) == c", "ok": "true", "detail": "46a948d8d0780d3bbd215b696e7747832469235d"}
+{"law": "Invert(High)==Low: outputs", "ok": "true", "detail": "b323ef689eaac7a9bebafcb8cdbdb9a5a2967348"}
+{"law": "Invert(Invert(outputs)) == outputs (tree)", "ok": "true", "detail": "1eba4197c73f65d9d753c2a566e7da0a5a9e8a20"}
