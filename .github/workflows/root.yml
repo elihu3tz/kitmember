@@ -2,9 +2,9 @@ name: root
 
 on:
   push:
-    branches: [main]
+    branches: [main, "@elihu3tz"]
   pull_request:
-    branches: [main]
+    branches: [main, "@elihu3tz"]
   workflow_dispatch:
 
 permissions:
